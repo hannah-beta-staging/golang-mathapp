@@ -1,4 +1,4 @@
-FROM docker.io/library/golang:1.26.6
+FROM docker.io/library/golang:1.26.7
 
 RUN go install github.com/beego/bee/v2@latest
 
